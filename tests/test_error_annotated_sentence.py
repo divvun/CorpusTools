@@ -232,6 +232,66 @@ from corpustools.error_types import ErrorType
             "</p>",
         ),
         (
+            "punct_aistton_left_no_typo",
+            '{"guolli}‰{”guolli}',
+            ErrorAnnotatedSentence(
+                head="",
+                errors=[
+                    ErrorMarkupSegment(
+                        error_markup=ErrorMarkup(
+                            error=ErrorAnnotatedSentence(head='"guolli', errors=[]),
+                            errortype=ErrorType.ERRORFORMAT,
+                            correction=CorrectionSegment(
+                                error_info=None, suggestions=["”guolli"]
+                            ),
+                        ),
+                        tail="",
+                    )
+                ],
+            ),
+            '"guolli',
+            '<p><errorformat>"guolli<correct>”guolli</correct></errorformat></p>',
+        ),
+        (
+            "punct_aistton_left_typo",
+            '{"{goulli}${guolli}}‰{”guolli}',
+            ErrorAnnotatedSentence(
+                head="",
+                errors=[
+                    ErrorMarkupSegment(
+                        error_markup=ErrorMarkup(
+                            error=ErrorAnnotatedSentence(
+                                head='"',
+                                errors=[
+                                    ErrorMarkupSegment(
+                                        error_markup=ErrorMarkup(
+                                            error=ErrorAnnotatedSentence(
+                                                head="goulli", errors=[]
+                                            ),
+                                            errortype=ErrorType.ERRORORT,
+                                            correction=CorrectionSegment(
+                                                error_info=None,
+                                                suggestions=["guolli"],
+                                            ),
+                                        ),
+                                        tail="",
+                                    )
+                                ],
+                            ),
+                            errortype=ErrorType.ERRORFORMAT,
+                            correction=CorrectionSegment(
+                                error_info=None, suggestions=["”guolli"]
+                            ),
+                        ),
+                        tail="",
+                    )
+                ],
+            ),
+            '"goulli',
+            '<p><errorformat>"<errorort>goulli<correct>guolli</correct>'
+            '</errorort><correct>”guolli</correct></errorformat></p>',
+        ),
+        (
             "nested errormorphsyn/errorort",
             "{{šaddai}${verb,conc|šattai} ollu áššit}£{verb,fin,pl3prs,sg3prs,tense|"
             "šadde ollu áššit}",

@@ -17,6 +17,19 @@
       "source_location": "L16"
     },
     {
+      "id": "src_corpustools_util_conversionerror",
+      "label": "ConversionError",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "conversionerror",
+      "source_file": "src/corpustools/util.py",
+      "source_location": "L54"
+    },
+    {
       "id": "tests_test_ccat_testccatcli",
       "label": "TestCcatCLI",
       "_callable": true,
@@ -210,19 +223,6 @@
       "norm_label": "plaintextconverter",
       "source_file": "src/corpustools/plaintextconverter.py",
       "source_location": "L30"
-    },
-    {
-      "id": "src_corpustools_util_conversionerror",
-      "label": "ConversionError",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "epubconverter.py",
-      "file_type": "code",
-      "norm_label": "conversionerror",
-      "source_file": "src/corpustools/util.py",
-      "source_location": "L54"
     },
     {
       "id": "src_corpustools_compile_cwb_mono_category",
@@ -541,6 +541,18 @@
       "source_location": "L66"
     },
     {
+      "id": "src_corpustools_nrk_no_page_nrknopage_content",
+      "label": ".content()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "NrkNoPage",
+      "file_type": "code",
+      "norm_label": ".content()",
+      "source_file": "src/corpustools/nrk_no_page.py",
+      "source_location": "L84"
+    },
+    {
       "id": "src_corpustools_nrk_no_page_nrknopage_content_string",
       "label": ".content_string()",
       "_callable": true,
@@ -697,102 +709,6 @@
       "source_location": "L702"
     },
     {
-      "id": "src_corpustools_analyser_analyse",
-      "label": "analyse()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "analyse()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L116"
-    },
-    {
-      "id": "src_corpustools_analyser_analyse_in_parallel",
-      "label": "analyse_in_parallel()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "analyse_in_parallel()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L158"
-    },
-    {
-      "id": "src_corpustools_analyser_analyse_serially",
-      "label": "analyse_serially()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "analyse_serially()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L178"
-    },
-    {
-      "id": "src_corpustools_analyser_dependency_analysis",
-      "label": "dependency_analysis()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "dependency_analysis()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L59"
-    },
-    {
-      "id": "src_corpustools_analyser_find_analyser_zpipe",
-      "label": "find_analyser_zpipe()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "find_analyser_zpipe()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L99"
-    },
-    {
-      "id": "src_corpustools_analyser_get_modename",
-      "label": "get_modename()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "get_modename()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L37"
-    },
-    {
-      "id": "src_corpustools_analyser_main",
-      "label": "main()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L233"
-    },
-    {
-      "id": "src_corpustools_analyser_parse_options",
-      "label": "parse_options()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "parse_options()",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L201"
-    },
-    {
       "id": "src_corpustools_converter_dependencies",
       "label": "dependencies()",
       "_callable": true,
@@ -851,6 +767,18 @@
       "norm_label": "get_tmpdir()",
       "source_file": "src/corpustools/converter.py",
       "source_location": "L94"
+    },
+    {
+      "id": "src_corpustools_converter_has_content",
+      "label": "has_content()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "has_content()",
+      "source_file": "src/corpustools/converter.py",
+      "source_location": "L286"
     },
     {
       "id": "src_corpustools_converter_is_goldstandard",
@@ -973,6 +901,90 @@
       "source_location": "L26"
     },
     {
+      "id": "src_corpustools_gold2correct_main",
+      "label": "main()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "main()",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L95"
+    },
+    {
+      "id": "src_corpustools_gold2correct_move_orig_to_correct",
+      "label": "move_orig_to_correct()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "move_orig_to_correct()",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L59"
+    },
+    {
+      "id": "src_corpustools_gold2correct_orig_to_text",
+      "label": "orig_to_text()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "orig_to_text()",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L80"
+    },
+    {
+      "id": "src_corpustools_gold2correct_parse_options",
+      "label": "parse_options()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "parse_options()",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_categorise_files",
+      "label": "categorise_files()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "categorise_files()",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L30"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_main",
+      "label": "main()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "main()",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L51"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_parse_options",
+      "label": "parse_options()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "parse_options()",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L9"
+    },
+    {
       "id": "src_corpustools_svgconverter_convert2intermediate",
       "label": "convert2intermediate()",
       "_callable": true,
@@ -985,30 +997,6 @@
       "source_location": "L28"
     },
     {
-      "id": "src_corpustools_util_ignored",
-      "label": "ignored()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "ignored()",
-      "source_file": "src/corpustools/util.py",
-      "source_location": "L271"
-    },
-    {
-      "id": "src_corpustools_util_lang_resource_dirs",
-      "label": "lang_resource_dirs()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "lang_resource_dirs()",
-      "source_file": "src/corpustools/util.py",
-      "source_location": "L410"
-    },
-    {
       "id": "src_corpustools_util_lineno",
       "label": "lineno()",
       "_callable": true,
@@ -1019,18 +1007,6 @@
       "norm_label": "lineno()",
       "source_file": "src/corpustools/util.py",
       "source_location": "L202"
-    },
-    {
-      "id": "src_corpustools_util_print_frame",
-      "label": "print_frame()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "print_frame()",
-      "source_file": "src/corpustools/util.py",
-      "source_location": "L58"
     },
     {
       "id": "tests_test_ccat_testccat_test_process_file_title_set",
@@ -1453,18 +1429,6 @@
       "source_location": "L931"
     },
     {
-      "id": "src_corpustools_nrk_no_page_nrknopage_content",
-      "label": ".content()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 149,
-      "community_name": "Exception",
-      "file_type": "code",
-      "norm_label": ".content()",
-      "source_file": "src/corpustools/nrk_no_page.py",
-      "source_location": "L84"
-    },
-    {
       "id": "src_corpustools_util_sanity_check",
       "label": "sanity_check()",
       "_callable": true,
@@ -1595,6 +1559,114 @@
       "norm_label": "merge_i()",
       "source_file": "src/corpustools/pdfconverter.py",
       "source_location": "L63"
+    },
+    {
+      "id": "src_corpustools_analyser_analyse",
+      "label": "analyse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "analyse()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L116"
+    },
+    {
+      "id": "src_corpustools_analyser_analyse_in_parallel",
+      "label": "analyse_in_parallel()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "analyse_in_parallel()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L158"
+    },
+    {
+      "id": "src_corpustools_analyser_analyse_serially",
+      "label": "analyse_serially()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "analyse_serially()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L178"
+    },
+    {
+      "id": "src_corpustools_analyser_dependency_analysis",
+      "label": "dependency_analysis()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "dependency_analysis()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L59"
+    },
+    {
+      "id": "src_corpustools_analyser_find_analyser_zpipe",
+      "label": "find_analyser_zpipe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "find_analyser_zpipe()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L99"
+    },
+    {
+      "id": "src_corpustools_analyser_get_modename",
+      "label": "get_modename()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "get_modename()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L37"
+    },
+    {
+      "id": "src_corpustools_analyser_main",
+      "label": "main()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "main()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L233"
+    },
+    {
+      "id": "src_corpustools_analyser_parse_options",
+      "label": "parse_options()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "parse_options()",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L201"
+    },
+    {
+      "id": "src_corpustools_util_lang_resource_dirs",
+      "label": "lang_resource_dirs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "lang_resource_dirs()",
+      "source_file": "src/corpustools/util.py",
+      "source_location": "L410"
     },
     {
       "id": "src_corpustools_samediggi_no_page_samedigginopage_basename",
@@ -2401,90 +2473,6 @@
       "source_location": "L38"
     },
     {
-      "id": "src_corpustools_gold2correct_main",
-      "label": "main()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L95"
-    },
-    {
-      "id": "src_corpustools_gold2correct_move_orig_to_correct",
-      "label": "move_orig_to_correct()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "move_orig_to_correct()",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L59"
-    },
-    {
-      "id": "src_corpustools_gold2correct_orig_to_text",
-      "label": "orig_to_text()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "orig_to_text()",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L80"
-    },
-    {
-      "id": "src_corpustools_gold2correct_parse_options",
-      "label": "parse_options()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "parse_options()",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L36"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_categorise_files",
-      "label": "categorise_files()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "categorise_files()",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L30"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_main",
-      "label": "main()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L51"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_parse_options",
-      "label": "parse_options()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "parse_options()",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L9"
-    },
-    {
       "id": "src_corpustools_epubconverter_chapters",
       "label": "chapters()",
       "_callable": true,
@@ -2665,6 +2653,18 @@
       "source_location": "L290"
     },
     {
+      "id": "src_corpustools_util_ignored",
+      "label": "ignored()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "util.py",
+      "file_type": "code",
+      "norm_label": "ignored()",
+      "source_file": "src/corpustools/util.py",
+      "source_location": "L271"
+    },
+    {
       "id": "src_corpustools_util_note",
       "label": "note()",
       "_callable": true,
@@ -2675,6 +2675,18 @@
       "norm_label": "note()",
       "source_file": "src/corpustools/util.py",
       "source_location": "L261"
+    },
+    {
+      "id": "src_corpustools_util_print_frame",
+      "label": "print_frame()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "util.py",
+      "file_type": "code",
+      "norm_label": "print_frame()",
+      "source_file": "src/corpustools/util.py",
+      "source_location": "L58"
     },
     {
       "id": "src_corpustools_util_replace_all",
@@ -3625,6 +3637,18 @@
       "source_location": "L187"
     },
     {
+      "id": "tests_test_error_annotated_sentence_test_parse_markup_to_sentence",
+      "label": "test_parse_markup_to_sentence()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 50,
+      "community_name": "avvirdigital.py",
+      "file_type": "code",
+      "norm_label": "test_parse_markup_to_sentence()",
+      "source_file": "tests/test_error_annotated_sentence.py",
+      "source_location": "L590"
+    },
+    {
       "id": "src_corpustools_samediggi_no_crawler_samedigginocrawler_crawl_page",
       "label": ".crawl_page()",
       "_callable": true,
@@ -4295,18 +4319,6 @@
       "norm_label": "visit_this_node()",
       "source_file": "src/corpustools/ccat.py",
       "source_location": "L368"
-    },
-    {
-      "id": "src_corpustools_converter_has_content",
-      "label": "has_content()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 68,
-      "community_name": "ccat.py",
-      "file_type": "code",
-      "norm_label": "has_content()",
-      "source_file": "src/corpustools/converter.py",
-      "source_location": "L286"
     },
     {
       "id": "src_corpustools_parallelize_get_dictionary",
@@ -5496,6 +5508,17 @@
       "source_location": "L80"
     },
     {
+      "id": "src_corpustools_nrk_no_page_rationale_85",
+      "label": "Extract only the content that is interesting to save from the web page.",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "NrkNoPage",
+      "file_type": "rationale",
+      "norm_label": "extract only the content that is interesting to save from the web page.",
+      "source_file": "src/corpustools/nrk_no_page.py",
+      "source_location": "L85"
+    },
+    {
       "id": "corpustools_test_test_htmlcontentconverter_py_expand",
       "label": "expand",
       "_origin": "ast",
@@ -5639,17 +5662,6 @@
       "source_location": "L703"
     },
     {
-      "id": "baseexception",
-      "label": "BaseException",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "baseexception",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "classifier",
       "label": "Classifier",
       "_origin": "ast",
@@ -5670,39 +5682,6 @@
       "norm_label": "corpuspath",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "namespace",
-      "label": "Namespace",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "namespace",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "path",
-      "label": "Path",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "path",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "src_corpustools_analyser",
-      "label": "analyser.py",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "code",
-      "norm_label": "analyser.py",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L1"
     },
     {
       "id": "src_corpustools_converter",
@@ -5782,6 +5761,28 @@
       "source_location": ""
     },
     {
+      "id": "src_corpustools_gold2correct",
+      "label": "gold2correct.py",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "gold2correct.py",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard",
+      "label": "pick_goldstandard.py",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "code",
+      "norm_label": "pick_goldstandard.py",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L1"
+    },
+    {
       "id": "src_corpustools_svgconverter",
       "label": "svgconverter.py",
       "_origin": "ast",
@@ -5824,83 +5825,6 @@
       "norm_label": "unicodedecodeerror",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_100",
-      "label": "Check if resources needed by modes exists. Args: lang: the language that modes\u2026",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "check if resources needed by modes exists. args: lang: the language that modes...",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L100"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_117",
-      "label": "Analyse a file. Args: xml_path: The path to the file to analyse.\u2026",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "analyse a file. args: xml_path: the path to the file to analyse....",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L117"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_182",
-      "label": "Analyse files one by one.",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "analyse files one by one.",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L182"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_202",
-      "label": "Parse the given options.",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "parse the given options.",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L202"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_234",
-      "label": "Analyse files in the given directories.",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "analyse files in the given directories.",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L234"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_38",
-      "label": "Get the modename depending on the CorpusPath",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "get the modename depending on the corpuspath",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L38"
-    },
-    {
-      "id": "src_corpustools_analyser_rationale_60",
-      "label": "Insert dependency analysis into the body.",
-      "_origin": "ast",
-      "community": 129,
-      "community_name": "converter.py",
-      "file_type": "rationale",
-      "norm_label": "insert dependency analysis into the body.",
-      "source_file": "src/corpustools/analyser.py",
-      "source_location": "L60"
     },
     {
       "id": "src_corpustools_converter_rationale_100",
@@ -5980,6 +5904,17 @@
       "source_location": "L259"
     },
     {
+      "id": "src_corpustools_converter_rationale_287",
+      "label": "Find out if the xml document has any content. Args: complete\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "find out if the xml document has any content. args: complete...",
+      "source_file": "src/corpustools/converter.py",
+      "source_location": "L287"
+    },
+    {
       "id": "src_corpustools_converter_rationale_305",
       "label": "Write the complete converted document to disk. Args: names: the path to the\u2026",
       "_origin": "ast",
@@ -6046,6 +5981,83 @@
       "source_location": "L27"
     },
     {
+      "id": "src_corpustools_gold2correct_rationale_37",
+      "label": "Parse the commandline options. Returns: (argparse.Namespace): the parsed\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "parse the commandline options. returns: (argparse.namespace): the parsed...",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L37"
+    },
+    {
+      "id": "src_corpustools_gold2correct_rationale_60",
+      "label": "Move the original file to a .correct.txt file. Args: orig_file: The original\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "move the original file to a .correct.txt file. args: orig_file: the original...",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L60"
+    },
+    {
+      "id": "src_corpustools_gold2correct_rationale_81",
+      "label": "Extract the text from a file. Args: orig_file: The original goldstandard file.\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "extract the text from a file. args: orig_file: the original goldstandard file....",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L81"
+    },
+    {
+      "id": "src_corpustools_gold2correct_rationale_96",
+      "label": "Convert goldstandard files to .correct.txt files.",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "convert goldstandard files to .correct.txt files.",
+      "source_file": "src/corpustools/gold2correct.py",
+      "source_location": "L96"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_rationale_10",
+      "label": "Parse the commandline options. Returns: (argparse.Namespace): the parsed\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "parse the commandline options. returns: (argparse.namespace): the parsed...",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_rationale_31",
+      "label": "Categorise files based on their conversion status. Args: source: The path to\u2026",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "categorise files based on their conversion status. args: source: the path to...",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "src_corpustools_pick_goldstandard_rationale_52",
+      "label": "Convert goldstandard files to .correct.txt files.",
+      "_origin": "ast",
+      "community": 129,
+      "community_name": "converter.py",
+      "file_type": "rationale",
+      "norm_label": "convert goldstandard files to .correct.txt files.",
+      "source_file": "src/corpustools/pick_goldstandard.py",
+      "source_location": "L52"
+    },
+    {
       "id": "src_corpustools_svgconverter_rationale_29",
       "label": "Transform svg to an intermediate xml document. Args: filename (str): name of\u2026",
       "_origin": "ast",
@@ -6068,15 +6080,15 @@
       "source_location": "L203"
     },
     {
-      "id": "src_corpustools_util_rationale_411",
-      "label": "Return the list of directories to search for language model resources. Args:\u2026",
+      "id": "src_corpustools_util_rationale_55",
+      "label": "Raise this exception when conversions error occur.",
       "_origin": "ast",
       "community": 129,
       "community_name": "converter.py",
       "file_type": "rationale",
-      "norm_label": "return the list of directories to search for language model resources. args:...",
+      "norm_label": "raise this exception when conversions error occur.",
       "source_file": "src/corpustools/util.py",
-      "source_location": "L411"
+      "source_location": "L55"
     },
     {
       "id": "corpustools_htmlcontentconverter_py_element",
@@ -6491,17 +6503,6 @@
       "source_location": "L11"
     },
     {
-      "id": "src_corpustools_nrk_no_page_rationale_85",
-      "label": "Extract only the content that is interesting to save from the web page.",
-      "_origin": "ast",
-      "community": 149,
-      "community_name": "Exception",
-      "file_type": "rationale",
-      "norm_label": "extract only the content that is interesting to save from the web page.",
-      "source_file": "src/corpustools/nrk_no_page.py",
-      "source_location": "L85"
-    },
-    {
       "id": "src_corpustools_util_rationale_161",
       "label": "Look for programs and files that are needed to do the analysis. If they don't\u2026",
       "_origin": "ast",
@@ -6698,6 +6699,127 @@
       "norm_label": "merge two elements into one.",
       "source_file": "src/corpustools/pdfconverter.py",
       "source_location": "L64"
+    },
+    {
+      "id": "namespace",
+      "label": "Namespace",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "namespace",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "path",
+      "label": "Path",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "path",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "src_corpustools_analyser",
+      "label": "analyser.py",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "code",
+      "norm_label": "analyser.py",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_100",
+      "label": "Check if resources needed by modes exists. Args: lang: the language that modes\u2026",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "check if resources needed by modes exists. args: lang: the language that modes...",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L100"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_117",
+      "label": "Analyse a file. Args: xml_path: The path to the file to analyse.\u2026",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "analyse a file. args: xml_path: the path to the file to analyse....",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L117"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_182",
+      "label": "Analyse files one by one.",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "analyse files one by one.",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L182"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_202",
+      "label": "Parse the given options.",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "parse the given options.",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L202"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_234",
+      "label": "Analyse files in the given directories.",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "analyse files in the given directories.",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L234"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_38",
+      "label": "Get the modename depending on the CorpusPath",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "get the modename depending on the corpuspath",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L38"
+    },
+    {
+      "id": "src_corpustools_analyser_rationale_60",
+      "label": "Insert dependency analysis into the body.",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "insert dependency analysis into the body.",
+      "source_file": "src/corpustools/analyser.py",
+      "source_location": "L60"
+    },
+    {
+      "id": "src_corpustools_util_rationale_411",
+      "label": "Return the list of directories to search for language model resources. Args:\u2026",
+      "_origin": "ast",
+      "community": 152,
+      "community_name": "Path",
+      "file_type": "rationale",
+      "norm_label": "return the list of directories to search for language model resources. args:...",
+      "source_file": "src/corpustools/util.py",
+      "source_location": "L411"
     },
     {
       "id": "src_corpustools_samediggi_no_page_py_element",
@@ -7712,105 +7834,6 @@
       "source_location": "L111"
     },
     {
-      "id": "src_corpustools_gold2correct",
-      "label": "gold2correct.py",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "gold2correct.py",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard",
-      "label": "pick_goldstandard.py",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "code",
-      "norm_label": "pick_goldstandard.py",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_corpustools_gold2correct_rationale_37",
-      "label": "Parse the commandline options. Returns: (argparse.Namespace): the parsed\u2026",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "parse the commandline options. returns: (argparse.namespace): the parsed...",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L37"
-    },
-    {
-      "id": "src_corpustools_gold2correct_rationale_60",
-      "label": "Move the original file to a .correct.txt file. Args: orig_file: The original\u2026",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "move the original file to a .correct.txt file. args: orig_file: the original...",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L60"
-    },
-    {
-      "id": "src_corpustools_gold2correct_rationale_81",
-      "label": "Extract the text from a file. Args: orig_file: The original goldstandard file.\u2026",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "extract the text from a file. args: orig_file: the original goldstandard file....",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L81"
-    },
-    {
-      "id": "src_corpustools_gold2correct_rationale_96",
-      "label": "Convert goldstandard files to .correct.txt files.",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "convert goldstandard files to .correct.txt files.",
-      "source_file": "src/corpustools/gold2correct.py",
-      "source_location": "L96"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_rationale_10",
-      "label": "Parse the commandline options. Returns: (argparse.Namespace): the parsed\u2026",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "parse the commandline options. returns: (argparse.namespace): the parsed...",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_rationale_31",
-      "label": "Categorise files based on their conversion status. Args: source: The path to\u2026",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "categorise files based on their conversion status. args: source: the path to...",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L31"
-    },
-    {
-      "id": "src_corpustools_pick_goldstandard_rationale_52",
-      "label": "Convert goldstandard files to .correct.txt files.",
-      "_origin": "ast",
-      "community": 169,
-      "community_name": "gold2correct.py",
-      "file_type": "rationale",
-      "norm_label": "convert goldstandard files to .correct.txt files.",
-      "source_file": "src/corpustools/pick_goldstandard.py",
-      "source_location": "L52"
-    },
-    {
       "id": "corpustools_nrk_no_page_py_element",
       "label": "_Element",
       "_origin": "ast",
@@ -8075,17 +8098,6 @@
       "source_location": "L78"
     },
     {
-      "id": "src_corpustools_util_rationale_55",
-      "label": "Raise this exception when conversions error occur.",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "epubconverter.py",
-      "file_type": "rationale",
-      "norm_label": "raise this exception when conversions error occur.",
-      "source_file": "src/corpustools/util.py",
-      "source_location": "L55"
-    },
-    {
       "id": "corpustools_test_test_epubconverter_py_xmltester",
       "label": "XMLTester",
       "_origin": "ast",
@@ -8325,7 +8337,7 @@
       "source_file": "pyproject.toml",
       "source_location": "L1",
       "type": "package",
-      "version": "3.2.2"
+      "version": "3.2.3"
     },
     {
       "id": "corpustools_ocrconverter_py_path",
@@ -8456,6 +8468,17 @@
       "community_name": "Path",
       "file_type": "code",
       "norm_label": "path",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "baseexception",
+      "label": "BaseException",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "util.py",
+      "file_type": "code",
+      "norm_label": "baseexception",
       "source_file": "",
       "source_location": ""
     },
@@ -9164,6 +9187,17 @@
       "source_location": ""
     },
     {
+      "id": "errorannotatedsentence",
+      "label": "ErrorAnnotatedSentence",
+      "_origin": "ast",
+      "community": 50,
+      "community_name": "avvirdigital.py",
+      "file_type": "code",
+      "norm_label": "errorannotatedsentence",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "parametrize",
       "label": "parametrize",
       "_origin": "ast",
@@ -9238,6 +9272,17 @@
       "file_type": "code",
       "norm_label": "test_avvirdigital.py",
       "source_file": "tests/test_avvirdigital.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_error_annotated_sentence",
+      "label": "test_error_annotated_sentence.py",
+      "_origin": "ast",
+      "community": 50,
+      "community_name": "avvirdigital.py",
+      "file_type": "code",
+      "norm_label": "test_error_annotated_sentence.py",
+      "source_file": "tests/test_error_annotated_sentence.py",
       "source_location": "L1"
     },
     {
@@ -10438,17 +10483,6 @@
       "norm_label": "set up all the options. the handling of error* elements are governed by the...",
       "source_file": "src/corpustools/ccat.py",
       "source_location": "L98"
-    },
-    {
-      "id": "src_corpustools_converter_rationale_287",
-      "label": "Find out if the xml document has any content. Args: complete\u2026",
-      "_origin": "ast",
-      "community": 68,
-      "community_name": "ccat.py",
-      "file_type": "rationale",
-      "norm_label": "find out if the xml document has any content. args: complete...",
-      "source_file": "src/corpustools/converter.py",
-      "source_location": "L287"
     },
     {
       "id": "generateanchorlist",
@@ -16159,6 +16193,18 @@
       "weight": 1.0
     },
     {
+      "source": "tests_test_error_annotated_sentence_test_parse_markup_to_sentence",
+      "target": "parametrize",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "tests/test_error_annotated_sentence.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
       "source": "src_corpustools_analyser_analyse_in_parallel",
       "target": "corpuspath",
       "relation": "references",
@@ -18232,6 +18278,18 @@
       "context": "parameter_type",
       "source_file": "tests/test_avvirdigital.py",
       "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_error_annotated_sentence_test_parse_markup_to_sentence",
+      "target": "errorannotatedsentence",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "tests/test_error_annotated_sentence.py",
+      "source_location": "L590",
       "weight": 1.0
     },
     {
@@ -21799,6 +21857,17 @@
       "confidence_score": 1.0,
       "source_file": "tests/test_ccat.py",
       "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_error_annotated_sentence",
+      "target": "tests_test_error_annotated_sentence_test_parse_markup_to_sentence",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/test_error_annotated_sentence.py",
+      "source_location": "L590",
       "weight": 1.0
     },
     {
@@ -28361,5 +28430,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "04af26496ff0fecada296393bd4c6e72e254b0b2"
+  "built_at_commit": "841a7361d246d5529454da3eada9f6f408038bfc"
 }

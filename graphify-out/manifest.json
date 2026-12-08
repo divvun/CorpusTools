@@ -90,9 +90,9 @@
     "semantic_hash": "4c98590474599b0fa632003cb971ba06"
   },
   "pyproject.toml": {
-    "mtime": 1795778572.5955572,
-    "seen": 1795778625.5563111,
-    "ast_hash": "8292ee2f773b2e4c4969541a29e23c80",
+    "mtime": 1796736653.2990797,
+    "seen": 1796736681.7598279,
+    "ast_hash": "94348e18db3b370769aa3a4251bf2399",
     "semantic_hash": ""
   },
   ".github/workflows/docs.yml": {
@@ -630,8 +630,8 @@
     "semantic_hash": ""
   },
   "src/corpustools/nrk_no_crawler.py": {
-    "mtime": 1795778464.5702434,
-    "seen": 1795778500.8299022,
+    "mtime": 1795778844.6024961,
+    "seen": 1796736639.1070569,
     "ast_hash": "d3a00b35da4801aced23424b11bed8f6",
     "semantic_hash": ""
   },
@@ -660,8 +660,8 @@
     "semantic_hash": ""
   },
   "src/corpustools/parallelize.py": {
-    "mtime": 1795777678.8912175,
-    "seen": 1795778458.64414,
+    "mtime": 1795778844.5391111,
+    "seen": 1796736639.10706,
     "ast_hash": "1aa34081a9320aad06a1bbff46485905",
     "semantic_hash": ""
   },
@@ -912,9 +912,9 @@
     "semantic_hash": ""
   },
   "tests/test_error_annotated_sentence.py": {
-    "mtime": 1793054911.0196187,
-    "seen": 1793119693.778046,
-    "ast_hash": "e830d8d4e0423b3b147c915e159fbbd9",
+    "mtime": 1796736397.218,
+    "seen": 1796736639.107085,
+    "ast_hash": "e2a35ccf73095c7893e50e7b6ecd535b",
     "semantic_hash": ""
   },
   "tests/test_error_types.py": {
@@ -1443,18 +1443,6 @@
     "mtime": 1795517766.6479223,
     "seen": 1795517800.965734,
     "ast_hash": "9b4412c8c200224d9c09ced827233aab",
-    "semantic_hash": ""
-  },
-  "src/corpustools/sjekk_nrk.py": {
-    "mtime": 1795775641.1476662,
-    "seen": 1795775932.904526,
-    "ast_hash": "456f63367c12571a212c7498f2ecc167",
-    "semantic_hash": ""
-  },
-  "src/corpustools/pluff.md": {
-    "mtime": 1795776803.1419559,
-    "seen": 1795778458.644213,
-    "ast_hash": "e96af8f03f6c857ab2448a52620cde91",
     "semantic_hash": ""
   }
 }
