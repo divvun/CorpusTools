@@ -1,7 +1,10 @@
 # BEFORE YOU READ FURTHER
 
-The `compile_cwb_files.py` is the new script. All the other files are old,
-but kept for reference.
+The new script that replaced these files (first `compile_cwb_files.py`, later
+`compile_cwb_mono` in CorpusTools) has itself been superseded by
+[compile-cwb-mono](https://github.com/giellatekno/korp/tree/main/compile-cwb-mono) in the
+[korp](https://github.com/giellatekno/korp) repository. All the files here are
+old, but kept for reference.
 
 # What is this
 
@@ -37,8 +40,8 @@ as the documentation is good, it's really ok.
 (e.g. `sme_science_20230510`).
 
 How to run it given in the file. It requires some parameters to be set.
-See the comment inside in the `run_compile_corpus_xsl()` function in
-`compile_cwb_files.py`.
+See the comment inside the `run_compile_corpus_xsl()` function in the
+(now removed) `compile_cwb_files.py`.
 
 inputs:  (disse må gis til scriptet som kjører .xsl fila)
 - cDomain: category, e.g. "science", "facta", "news", etc. The folders that
