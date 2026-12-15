@@ -37,8 +37,6 @@ The analysed files produced by
 contain a dependency element, that contain the dependency analysis of the
 original files content.
 
-Prints the content of the disambiguation element.
-
 ```sh
 ccat -dep sda/sda_2006_1_aikio1.pdf.xml
 ```
@@ -56,14 +54,6 @@ ccat -dep corpus-sme/analysed/admin/sd/other_files/vl_05_1.doc.xml
 find analysed/science -name "*.pdf.xml" | xargs ccat -dep
 ```
 
-Printing disambiguation elements
-
-```sh
-ccat -dis corpus-sme/analysed/admin
-ccat -dis corpus-sme/analysed/admin/sd/other_files/vl_05_1.doc.xml
-find analysed/science -name "*.pdf.xml" | xargs ccat -dis
-```
-
 ## Printing errormarkup content
 
 This usage mode is used in the speller tests. Examples of this usage pattern is
@@ -74,7 +64,7 @@ found in the make files in $GTBIG/prooftools.
 ```sh
 usage: ccat [-h] [--version] [-l LANG] [-T] [-L] [-t] [-a] [-c] [-C] [-ort]
             [-ortreal] [-morphsyn] [-syn] [-lex] [-format] [-foreign]
-            [-noforeign] [-withforeign] [-typos] [-f] [-S] [-dis] [-dep]
+            [-noforeign] [-withforeign] [-typos] [-f] [-S] [-dep]
             [-hyph HYPH_REPLACEMENT]
             targets [targets ...]
 
@@ -118,7 +108,6 @@ options:
                         word.
   -S                    Print the whole text one word per line; typos have tab
                         separated corrections
-  -dis                  Print the disambiguation element
   -dep                  Print the dependency element
   -hyph HYPH_REPLACEMENT
                         Replace hyph tags with the given argument

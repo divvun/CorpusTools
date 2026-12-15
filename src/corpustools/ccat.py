@@ -62,7 +62,6 @@ class PrintOptions:
     typos: bool
     print_filename: bool
     one_word_per_line: bool
-    disambiguation: bool
     dependency: bool
     hyph_replacement: str
     orthography: str | None
@@ -90,7 +89,6 @@ def make_options(  # noqa: PLR0913
     typos: bool = False,
     print_filename: bool = False,
     one_word_per_line: bool = False,
-    disambiguation: bool = False,
     dependency: bool = False,
     hyph_replacement: str = "",
     orthography: str | None = None,
@@ -169,7 +167,6 @@ def make_options(  # noqa: PLR0913
         typos=typos,
         print_filename=print_filename,
         one_word_per_line=typos or one_word_per_line,
-        disambiguation=disambiguation,
         dependency=dependency,
         hyph_replacement="<hyph/>" if hyph_replacement == "xml" else hyph_replacement,
         orthography=orthography,
@@ -432,11 +429,6 @@ def process_file(options: PrintOptions, tree: etree.ElementTree) -> StringIO:
     handle_hyph(options, tree)
     if options.dependency and (dependency := tree.find(".//dependency")) is not None:
         print_element(dependency, buffer)
-    elif (
-        options.disambiguation
-        and (disambiguation := tree.find(".//disambiguation")) is not None
-    ):
-        print_element(disambiguation, buffer)
     else:
         tree_lang = get_lang(tree)
         for paragraph in tree.findall(".//p"):
@@ -629,12 +621,6 @@ def parse_options():
                         typos have tab separated corrections",
     )
     parser.add_argument(
-        "-dis",
-        dest="disambiguation",
-        action="store_true",
-        help="Print the disambiguation element",
-    )
-    parser.add_argument(
         "-dep",
         dest="dependency",
         action="store_true",
@@ -749,7 +735,6 @@ def _main() -> None:
         print_filename=args.print_filename,
         one_word_per_line=args.one_word_per_line,
         dependency=args.dependency,
-        disambiguation=args.disambiguation,
         hyph_replacement=args.hyph_replacement,
         orthography=args.orthography,
     )
