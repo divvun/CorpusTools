@@ -26,7 +26,6 @@ nav:
           - analyse_corpus: scripts/analyse_corpus.md
           - ccat: scripts/ccat.md
           - clean_prestable: scripts/clean_prestable.md
-          - clean_prestable: scripts/clean_prestable.md
           - compile_cwb_mono: scripts/compile_cwb_mono.md
           - convert2xml: scripts/convert2xml.md
           - dupefinder: scripts/dupefinder.md
