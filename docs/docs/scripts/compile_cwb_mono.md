@@ -1,7 +1,7 @@
 # compile_cwb_mono.py
 
-Concatenates all vrt-files in `corpus-xxx/korp_mono/` (which is made by the
-`korp_mono` script), and run the _Corpus WorkBench_ (`CWB`) toolchain to
+Concatenates all vrt-files in `corpus-xxx/korp_mono/` (which is made by
+[korp-mono-rs](https://github.com/giellatekno/korp-mono-rs), formerly the `korp_mono` script), and run the _Corpus WorkBench_ (`CWB`) toolchain to
 produce the final files needed for Korp (the files in the `data/` and
 `registry/` CWB folders).
 

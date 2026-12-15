@@ -15,6 +15,7 @@ A few examples:
 - [ccat](scripts/ccat.md) - Output text sections from an analysed or
   non-analysed corpus.
 - [korp_mono](scripts/korp_mono.md) - Convert analysed files to korp-input
+  (removed, superseded by [korp-mono-rs](https://github.com/giellatekno/korp-mono-rs))
 
 ## Installation from apertium nightly
 

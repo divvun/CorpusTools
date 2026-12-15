@@ -6,7 +6,8 @@ but kept for reference.
 # What is this
 
 The script takes as input the "korp-ready" files in "corpus-xxx/korp",
-(which is made by the `korp_mono` script), and creates the binary CWB files
+(which is made by
+[korp-mono-rs](https://github.com/giellatekno/korp-mono-rs), formerly the `korp_mono` script), and creates the binary CWB files
 that goes in the data/ and registry/ directories.
 
 After running the script, .yaml files need to be added to the Korp
