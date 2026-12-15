@@ -47,7 +47,6 @@ dev = [
 add_files_to_corpus = "corpustools.adder:main"
 analyse_corpus = "corpustools.analyser:main"
 ccat = "corpustools.ccat:main"
-compare_tmx_goldstandard = "corpustools.compare_tmx_goldstandard:main"
 compile_cwb_para = "corpustools.compile_cwb_para:main"
 convert2xml = "corpustools.convertermanager:main"
 corp2sentences = "corpustools.sentencedivider:main"
