@@ -20,6 +20,8 @@
 import argparse
 import logging
 import os
+import re
+import stat
 from concurrent.futures import Future, ProcessPoolExecutor, as_completed
 from functools import cache
 from pathlib import Path
@@ -30,6 +32,28 @@ from corpustools.common_arg_ncpus import NCpus
 from corpustools.corpuspath import CorpusPath, make_corpus_path
 
 LOGGER = logging.getLogger(__name__)
+
+# Git LFS v1 pointers are smaller than 1024 bytes, including extensions.
+LFS_POINTER_LIMIT = 1024
+LFS_POINTER = re.compile(
+    rb"version https://git-lfs\.github\.com/spec/v1\r?\n"
+    rb"(?:ext-[0-9]+-[a-z0-9.-]+ sha256:[0-9a-f]{64}\r?\n)*"
+    rb"oid sha256:[0-9a-f]{64}\r?\n"
+    rb"size [0-9]+(?:\r?\n)?"
+)
+
+
+def is_lfs_pointer(path: Path) -> bool:
+    """Check short originals without decoding or loading whole documents."""
+    try:
+        info = path.stat()
+        if not stat.S_ISREG(info.st_mode) or info.st_size >= LFS_POINTER_LIMIT:
+            return False
+        with path.open("rb") as source:
+            return LFS_POINTER.fullmatch(source.read(LFS_POINTER_LIMIT)) is not None
+    except OSError:
+        # Leave missing or unreadable originals to the normal conversion path.
+        return False
 
 
 @cache
@@ -104,12 +128,15 @@ def convert_serially(files: list[CorpusPath], lazy_conversion: bool = False) -> 
             LOGGER.warning("Could not convert %s\n%s", orig_file.orig, error)
 
 
-def corpus_paths(sources: list[str]) -> Iterator[CorpusPath]:
+def corpus_paths(
+    sources: list[str], *, create_xsl: bool = True
+) -> Iterator[CorpusPath]:
     """Yield all convertible files in sources.
 
     Args:
         sources (list of str): a list of files or directories where
             convertable files are found.
+        create_xsl: write missing metadata files during discovery.
     Yields:
         Convertible files found in sources.
     """
@@ -118,10 +145,10 @@ def corpus_paths(sources: list[str]) -> Iterator[CorpusPath]:
     paths = (Path(source) for source in sources)
     for path in paths:
         if path.is_file():
-            yield make_corpus_path(path.as_posix())
+            yield make_corpus_path(path.as_posix(), create_xsl=create_xsl)
         elif path.is_dir():
             for xsl_file in path.rglob("*.xsl"):
-                yield make_corpus_path(xsl_file.as_posix())
+                yield make_corpus_path(xsl_file.as_posix(), create_xsl=create_xsl)
         else:
             LOGGER.error(
                 "Can not process %s\nThis is neither a file nor a directory.",
@@ -129,21 +156,38 @@ def corpus_paths(sources: list[str]) -> Iterator[CorpusPath]:
             )
 
 
-def collect_files(sources: list[str], goldstandard: bool = False) -> list[CorpusPath]:
+def collect_files(
+    sources: list[str], goldstandard: bool = False, *, check_lfs: bool = False
+) -> list[CorpusPath]:
     """Find all convertible files in sources.
 
     Args:
         sources (list of str): a list of files or directories where
             convertable files are found.
         goldstandard: also include goldstandard documents.
+        check_lfs: reject unresolved Git LFS pointers before writing metadata.
     """
     LOGGER.info("Collecting files to convert")
 
-    return [
-        c_path
-        for c_path in corpus_paths(sources)
-        if c_path.is_convertable(goldstandard)
-    ]
+    files = []
+    pending_xsl = []
+    for path in corpus_paths(sources, create_xsl=not check_lfs):
+        if check_lfs and not path.xsl.exists() and path.orig.exists():
+            pending_xsl.append(path)
+        if not path.is_convertable(goldstandard):
+            continue
+        if check_lfs and is_lfs_pointer(path.orig):
+            raise util.SetupError(
+                f"{path.orig} is a Git LFS pointer. "
+                f"Run 'git lfs pull' in {path.orig_corpus_dir} and retry."
+            )
+        files.append(path)
+
+    # Explicit originals can lack sidecars. Create them only if the batch passed.
+    for path in pending_xsl:
+        if not path.xsl.exists():
+            path.metadata.write_file()
+    return files
 
 
 def parse_options():
@@ -211,12 +255,10 @@ def main():
     LOGGER.setLevel(logging.WARNING)
     try:
         sanity_check()
+        args = parse_options()
+        files = collect_files(args.sources, args.goldstandard, check_lfs=True)
     except (util.SetupError, util.ExecutableMissingError) as error:
         raise SystemExit(str(error)) from error
-
-    args = parse_options()
-
-    files = collect_files(args.sources, args.goldstandard)
 
     try:
         if args.serial:

@@ -18,7 +18,7 @@
 """This file contains classes to handle corpus filenames."""
 
 import re
-from dataclasses import dataclass
+from dataclasses import InitVar, dataclass
 from pathlib import Path
 from typing import Iterator
 
@@ -44,11 +44,12 @@ MODULES = [
 ]
 
 
-def make_corpus_path(path: str) -> "CorpusPath":
+def make_corpus_path(path: str, *, create_xsl: bool = True) -> "CorpusPath":
     """Returns a CorpusPath from a given path
 
     Args:
         path: a path to a corpus file
+        create_xsl: write missing metadata to disk when the original exists
 
     Returns:
         A CorpusPath object
@@ -84,6 +85,7 @@ def make_corpus_path(path: str) -> "CorpusPath":
         lang=lang,
         dirsuffix="-".join(dirsuffixes),
         filepath=fix_filepath(Path(corpus_dict["corpusfile"])),
+        create_xsl=create_xsl,
     )
 
 
@@ -95,19 +97,25 @@ class CorpusPath:
     lang: str
     filepath: Path
     dirsuffix: str = ""
+    create_xsl: InitVar[bool] = True
 
-    def __post_init__(self):
+    def __post_init__(self, create_xsl: bool = True):
         """Initialise the metadata attribute."""
         self.metadata = xslsetter.MetadataHandler(self.xsl, create=True)
 
+        if self.xsl.exists():
+            return
+
         # If we do not have an xsl file, but we have an original file,
         # create the xsl file from the metadata
-        if not self.xsl.exists() and self.orig.exists():
-            self.metadata.write_file()
+        if self.orig.exists():
+            if create_xsl:
+                self.metadata.write_file()
+            return
 
         # If we do not have access to the -orig part of the corpus
         # at least read the parallel info from the converted doc
-        if not self.xsl.exists() and self.converted.exists():
+        if self.converted.exists():
             conv_xml = etree.parse(self.converted)
             for para_info in conv_xml.iter("parallel_text"):
                 self.metadata.set_parallel_text(
